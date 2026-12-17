@@ -6,6 +6,7 @@ The agent skills I use every day.
 
 | Skill | Say | What it does |
 |---|---|---|
+| [channel-orchestration](skills/channel-orchestration) | "orchestrate this in a swarm" | From a Woven Matter channel, starts one orchestrator chat in a project that spawns and manages many subagents. You talk only to the channel, which shows you just the decisions, blockers and results. |
 | [product-demo](skills/product-demo) | "record a demo of my app" | Records an app on screen (you perform, or the agent drives) and hands back a short, cut 1080p demo video for X, a landing page or a blog. Zooms, speed-ups, blur, music, narration or dub, captions. macOS. |
 
 ## Install
